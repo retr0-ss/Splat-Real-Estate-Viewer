@@ -1,0 +1,278 @@
+[
+  {
+    "size": "92 m2",
+    "slug": "demo-2plus1",
+    "rooms": "2+1",
+    "title": "Demo 2+1 Apartment",
+    "access": {
+      "expiresAt": null,
+      "maxVisits": null,
+      "shareToken": "replace-with-a-random-token",
+      "tokenRequired": true
+    },
+    "active": true,
+    "agency": {
+      "name": "Demo Realty",
+      "logoUrl": "",
+      "shortName": "DR"
+    },
+    "viewer": {
+      "url": "",
+      "type": "webgl-placeholder",
+      "source": "",
+      "settings": {
+        "quality": "adaptive",
+        "showNativeBranding": false
+      },
+      "scriptUrl": ""
+    },
+    "contact": {
+      "href": "mailto:info@example.com",
+      "email": "info@example.com",
+      "phone": ""
+    },
+    "district": "Kadikoy / Istanbul",
+    "hotspots": [
+      {
+        "id": "salon",
+        "yaw": -0.45,
+        "label": "Salon",
+        "pitch": -0.12,
+        "distance": 7.6
+      },
+      {
+        "id": "mutfak",
+        "yaw": 0.55,
+        "label": "Mutfak",
+        "pitch": -0.08,
+        "distance": 6.4
+      },
+      {
+        "id": "yatak-odasi",
+        "yaw": -1.45,
+        "label": "Yatak odasi",
+        "pitch": -0.1,
+        "distance": 6.8
+      },
+      {
+        "id": "balkon",
+        "yaw": 1.7,
+        "label": "Balkon",
+        "pitch": -0.04,
+        "distance": 7.2
+      }
+    ],
+    "priceLabel": "Fiyat gorusmede",
+    "description": "Aydinlik salon, net plan ve kullanisli oda gecisleriyle gezim oncesi eleme icin hazir demo portfoy.",
+    "productBrand": {
+      "name": "Splat Viewer"
+    },
+    "visualPalette": {
+      "wall": [
+        0.85,
+        0.87,
+        0.84
+      ],
+      "warm": [
+        0.9,
+        0.55,
+        0.22
+      ],
+      "floor": [
+        0.52,
+        0.38,
+        0.28
+      ],
+      "accent": [
+        0.12,
+        0.53,
+        0.42
+      ],
+      "shadow": [
+        0.16,
+        0.18,
+        0.2
+      ]
+    },
+    "navigationPoints": []
+  },
+  {
+    "size": "90 m2",
+    "slug": "yeni-2plus1",
+    "rooms": "2+1",
+    "title": "Sample 2+1 Apartment",
+    "access": {
+      "expiresAt": null,
+      "maxVisits": null,
+      "shareToken": "replace-with-a-random-token",
+      "tokenRequired": true
+    },
+    "active": true,
+    "agency": {
+      "name": "Demo Realty",
+      "logoUrl": "",
+      "shortName": "DR"
+    },
+    "viewer": {
+      "url": "",
+      "type": "webgl-placeholder",
+      "source": "",
+      "settings": {
+        "quality": "adaptive",
+        "showNativeBranding": false
+      },
+      "scriptUrl": ""
+    },
+    "contact": {
+      "href": "mailto:info@example.com",
+      "email": "info@example.com",
+      "phone": ""
+    },
+    "district": "Istanbul",
+    "hotspots": [
+      {
+        "id": "salon",
+        "yaw": -0.45,
+        "label": "Salon",
+        "pitch": -0.12,
+        "distance": 7.6
+      },
+      {
+        "id": "mutfak",
+        "yaw": 0.55,
+        "label": "Mutfak",
+        "pitch": -0.08,
+        "distance": 6.4
+      },
+      {
+        "id": "oda",
+        "yaw": -1.2,
+        "label": "Oda",
+        "pitch": -0.1,
+        "distance": 6.8
+      }
+    ],
+    "priceLabel": "Fiyat gorusmede",
+    "description": "3D splat deneyimiyle gezi oncesi evi detayli incelemek icin hazir portfoy.",
+    "productBrand": {
+      "name": "Splat Viewer"
+    },
+    "visualPalette": {
+      "wall": [
+        0.85,
+        0.87,
+        0.84
+      ],
+      "warm": [
+        0.9,
+        0.55,
+        0.22
+      ],
+      "floor": [
+        0.52,
+        0.38,
+        0.28
+      ],
+      "accent": [
+        0.12,
+        0.53,
+        0.42
+      ],
+      "shadow": [
+        0.16,
+        0.18,
+        0.2
+      ]
+    }
+  },
+  {
+    "size": "90 m2",
+    "slug": "portfoy-367658",
+    "rooms": "2+1",
+    "title": "Sample 3+1 Apartment",
+    "access": {
+      "expiresAt": null,
+      "maxVisits": null,
+      "shareToken": "replace-with-a-random-token",
+      "tokenRequired": true
+    },
+    "active": true,
+    "agency": {
+      "name": "Demo Realty",
+      "logoUrl": "",
+      "shortName": "DR"
+    },
+    "viewer": {
+      "url": "",
+      "type": "webgl-placeholder",
+      "source": "",
+      "settings": {
+        "quality": "adaptive",
+        "showNativeBranding": false
+      },
+      "scriptUrl": ""
+    },
+    "contact": {
+      "href": "mailto:info@example.com",
+      "email": "info@example.com",
+      "phone": ""
+    },
+    "district": "Istanbul",
+    "hotspots": [
+      {
+        "id": "salon",
+        "yaw": -0.45,
+        "label": "Salon",
+        "pitch": -0.12,
+        "distance": 7.6
+      },
+      {
+        "id": "mutfak",
+        "yaw": 0.55,
+        "label": "Mutfak",
+        "pitch": -0.08,
+        "distance": 6.4
+      },
+      {
+        "id": "oda",
+        "yaw": -1.2,
+        "label": "Oda",
+        "pitch": -0.1,
+        "distance": 6.8
+      }
+    ],
+    "priceLabel": "Fiyat gorusmede",
+    "description": "3D splat deneyimiyle gezi oncesi evi detayli incelemek icin hazir portfoy.",
+    "productBrand": {
+      "name": "Splat Viewer"
+    },
+    "visualPalette": {
+      "wall": [
+        0.85,
+        0.87,
+        0.84
+      ],
+      "warm": [
+        0.9,
+        0.55,
+        0.22
+      ],
+      "floor": [
+        0.52,
+        0.38,
+        0.28
+      ],
+      "accent": [
+        0.12,
+        0.53,
+        0.42
+      ],
+      "shadow": [
+        0.16,
+        0.18,
+        0.2
+      ]
+    },
+    "navigationPoints": []
+  }
+]
