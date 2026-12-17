@@ -1,0 +1,9 @@
+{
+	admin off
+	skip_install_trust
+}
+
+https://localhost:4443 {
+	tls internal
+	reverse_proxy 127.0.0.1:4197
+}
