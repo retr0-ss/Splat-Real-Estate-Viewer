@@ -1,0 +1,50 @@
+[Unit]
+Description=Splat Viewer Node Service
+Documentation=file:/opt/splat-viewer/current/deployment/PRODUCTION.md
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=splat-viewer
+Group=splat-viewer
+WorkingDirectory=/opt/splat-viewer/current
+EnvironmentFile=/etc/splat-viewer/production.env
+ExecStartPre=/usr/bin/node /opt/splat-viewer/current/deployment/production-preflight.mjs --caddyfile /etc/splat-viewer/Caddyfile
+ExecStart=/usr/bin/node /opt/splat-viewer/current/server/server.mjs
+Restart=on-failure
+RestartSec=5s
+TimeoutStartSec=30s
+TimeoutStopSec=20s
+KillSignal=SIGTERM
+KillMode=mixed
+UMask=0077
+LimitNOFILE=65535
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectClock=true
+ProtectHostname=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+SystemCallArchitectures=native
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+StateDirectory=splat-viewer
+StateDirectoryMode=0700
+RuntimeDirectory=splat-viewer
+RuntimeDirectoryMode=0700
+ReadWritePaths=/var/lib/splat-viewer
+ReadOnlyPaths=/etc/splat-viewer
+
+[Install]
+WantedBy=multi-user.target
